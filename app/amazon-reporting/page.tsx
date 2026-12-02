@@ -28,7 +28,7 @@ const features = [
   },
   {
     title: 'Delivered on your schedule',
-    body: 'Reports run automatically, weekly, mid-month or monthly, and land in your own Google Sheets with a link sent by email. No downloads or copy-and-paste.',
+    body: 'Reports run automatically, weekly, mid-month or monthly, and are saved to your own Google Sheets, with a link sent by email. No downloads or copy-and-paste.',
   },
 ]
 
