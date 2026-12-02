@@ -24,7 +24,7 @@ export const cases: Record<string, CaseStudy> = {
       "The brand sells through its website, dealers, Amazon and more than 30 trade shows a year, but had no clear way to compare profitability across products, channels or customer segments. Answering that meant exporting data from Fishbowl and Shopify, matching thousands of order lines by hand, and rebuilding pivot tables. Each report took a full day of senior staff time, and the team needed one about 20 times a year, counting month-end and ad hoc requests.",
     solutionName: 'Automated margin report',
     solution:
-      'An automation that pulls sales and cost data from Fishbowl, matches every order to its sales channel and customer segment using Shopify data, and delivers a finished report on the 1st of each month or whenever the team needs one. It shows previous-month and year-to-date margins by product, series, category and customer segment, with no manual work.',
+      'An automation that pulls sales and cost data from Fishbowl, matches every order to its sales channel and customer segment using Shopify data, and delivers a finished report on the 1st of each month or whenever the team needs one. It shows previous-month and year-to-date margins by product, series, category and customer segment, with no manual work. A weekly check flags any newly sold products that haven\'t been categorized yet, with a suggested product line and category based on similar items, so every sale lands in the right place before the monthly report runs.',
     results: [
       'Saves about 160 hours of staff time a year, roughly $13,600',
       "Runs on its own in about two minutes and ties line for line to Fishbowl's totals",
@@ -178,7 +178,7 @@ export const outdoorStoryCases = ['marginReport', 'orderAudit', 'amazonSku', 'mo
 const impact = [
   { value: '371 hours', label: 'of staff time saved each year' },
   { value: '$31,600', label: 'in staff time each year' },
-  { value: '6', label: 'automations running on their own' },
+  { value: '7', label: 'automations now in use' },
 ]
 
 export function ClientStoryHeader({ showIntro = true }: { showIntro?: boolean }) {
@@ -193,7 +193,7 @@ export function ClientStoryHeader({ showIntro = true }: { showIntro?: boolean })
         <p className="story-intro">
           The brand&apos;s small team was spending hours every week pulling exports from Shopify, Fishbowl, Amazon and
           ShippingEasy. They matched orders by hand and rebuilt the same spreadsheets month after month. Over four
-          months, we built six automations that connect those systems and deliver finished reports and daily alerts,
+          months, we built seven automations that connect those systems and deliver finished reports and daily alerts,
           with no copy-and-paste.
         </p>
       )}
