@@ -176,7 +176,7 @@ export function CaseCard({ c, maxResults, compact }: { c: CaseStudy; maxResults?
 export const outdoorStoryCases = ['marginReport', 'orderAudit', 'amazonSku', 'monthEnd']
 
 const impact = [
-  { value: '371 hours', label: 'of staff time saved each year' },
+  { value: '372 hours', label: 'of staff time saved each year' },
   { value: '$31,600', label: 'in staff time each year' },
   { value: '7', label: 'automations now in use' },
 ]
