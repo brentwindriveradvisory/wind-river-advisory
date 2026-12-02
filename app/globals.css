@@ -214,18 +214,21 @@ a {
 .btn-secondary {
   display: inline-block;
   background: transparent;
-  color: rgba(232, 245, 242, 0.85);
+  color: #e8f5f2;
+  padding: calc(0.75rem - 1px) calc(1.75rem - 1px);
+  border: 1px solid rgba(232, 245, 242, 0.7);
+  border-radius: 3px;
   font-size: 11.5px;
   font-weight: 500;
   letter-spacing: 0.10em;
   text-transform: uppercase;
-  border-bottom: 1px solid rgba(232, 245, 242, 0.4);
-  padding-bottom: 2px;
-  transition: opacity 0.2s;
+  transition: background 0.2s, border-color 0.2s;
 }
 
 .btn-secondary:hover {
-  opacity: 0.7;
+  background: rgba(255, 255, 255, 0.12);
+  border-color: #e8f5f2;
+  color: #e8f5f2;
 }
 
 /* ── SECTION COMMON ── */
@@ -985,6 +988,101 @@ footer {
 
   .cases-grid--three .case-card {
     padding: 2rem;
+  }
+}
+
+/* ── CLIENT STORY ── */
+.story-header {
+  margin-bottom: 2.5rem;
+}
+
+.story-client {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--teal);
+  margin-bottom: 1.25rem;
+  max-width: 760px;
+}
+
+.story-intro,
+.story-extra {
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--ink-mid);
+  line-height: 1.75;
+  max-width: 720px;
+}
+
+.story-intro {
+  margin-bottom: 2rem;
+}
+
+.story-extra {
+  margin-top: 1.5rem;
+}
+
+.impact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  max-width: 900px;
+}
+
+.impact-tile {
+  background: var(--white);
+  border-top: 2px solid var(--teal);
+  padding: 24px 28px;
+}
+
+.cases-bg--light .impact-tile {
+  background: var(--warm);
+}
+
+.impact-value {
+  display: block;
+  font-size: clamp(28px, 3vw, 38px);
+  font-weight: 400;
+  color: var(--ink);
+  line-height: 1.1;
+  margin-bottom: 0.35rem;
+}
+
+.impact-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 300;
+  color: var(--ink-mid);
+  line-height: 1.5;
+}
+
+.case-list {
+  list-style: disc;
+  padding-left: 1.2rem;
+  margin: 0.5rem 0 0.75rem;
+}
+
+.case-list li {
+  font-size: 14px;
+  font-weight: 300;
+  color: var(--ink-mid);
+  line-height: 1.7;
+  margin-bottom: 0.25rem;
+}
+
+.case-list strong {
+  font-weight: 500;
+  color: var(--ink);
+}
+
+.case-problem p + p {
+  margin-top: 0.5rem;
+}
+
+@media (max-width: 900px) {
+  .impact-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
   }
 }
 

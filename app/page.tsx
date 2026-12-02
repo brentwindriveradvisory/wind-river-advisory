@@ -1,7 +1,7 @@
 import Nav from '@/components/Nav'
 import ContactForm from '@/components/ContactForm'
 import Footer from '@/components/Footer'
-import { cases, CaseCard } from '@/components/cases'
+import { cases, CaseCard, ClientStoryHeader } from '@/components/cases'
 
 // ── Page ──────────────────────────────────────────────────────────────────
 
@@ -13,45 +13,34 @@ export default function Home() {
       {/* HERO */}
       <div className="hero-outer">
         <div className="hero-left">
-          <p className="hero-eyebrow">For small businesses &amp; nonprofits</p>
+          <p className="hero-eyebrow">For businesses &amp; nonprofits</p>
           <h1>
             Workflow automation and custom tools,{' '}
             <em>built for your operation</em>
           </h1>
           <p className="hero-lead">
-            Wind River Advisory helps small businesses and nonprofits simplify workflows, automate reporting and finance
+            Wind River Advisory helps businesses and nonprofits simplify workflows, automate reporting and finance
             tasks, and reduce administrative burden, using practical, custom-built tools and AI designed for how you work.
           </p>
           <div className="hero-actions">
             <a href="#contact" className="btn-primary">Book a discovery call</a>
-            <a href="#how" className="btn-secondary">See how it works</a>
+            <a href="#work" className="btn-secondary">See client results</a>
           </div>
         </div>
       </div>
 
-      {/* PROCESS STEPS */}
-      <section className="how-bg" id="how">
+      {/* CASE STUDIES (featured) */}
+      <section className="cases-bg cases-bg--light" id="work">
         <div className="section-inner">
-          <p className="section-label">The approach</p>
-          <h2 className="section-heading">From diagnosis to delivery</h2>
+          <p className="section-label">Our work</p>
+          <h2 className="section-heading">Real problems. Custom solutions.</h2>
           <p className="section-sub">
-            Whether the goal is identifying operational inefficiencies, integrating AI tools, or both,
-            we follow the same process: understand how your organization works, identify the
-            highest-impact opportunities, and build solutions that fit.
+            Every engagement starts with a specific operational problem. Here are a few recent examples.
           </p>
-          <div className="how-grid">
-            {[
-              { n: '01', title: 'Workflow mapping', body: 'We talk to your team and map your processes to understand how work actually gets done and where inefficiency or quality gaps exist.' },
-              { n: '02', title: 'Define the opportunity', body: 'We identify where the biggest gains are and what type of solution makes the most sense, whether that\'s an AI tool, a custom-built app, a workflow automation, or some combination.' },
-              { n: '03', title: 'Tailored solution design', body: 'We design a tech-based solution that fits seamlessly with how you operate. This could be either AI-based or a tool that requires no AI at all.' },
-              { n: '04', title: 'Deployment & growth', body: 'We roll out your solution and train your team to use it. We stay engaged after launch to refine and improve based on real-world use, and to identify the next opportunity as your business evolves.' },
-            ].map((step) => (
-              <div className="how-step" key={step.n}>
-                <div className="how-step-num">{step.n}</div>
-                <h3>{step.title}</h3>
-                <p>{step.body}</p>
-              </div>
-            ))}
+          <ClientStoryHeader showIntro={false} />
+          <div className="cases-grid">
+            <CaseCard c={cases.marginReport} compact />
+            <CaseCard c={cases.academy} compact />
           </div>
         </div>
       </section>
@@ -83,18 +72,29 @@ export default function Home() {
         </div>
       </section>
 
-      {/* CASE STUDIES (featured) */}
-      <section className="cases-bg cases-bg--light" id="work">
+      {/* PROCESS STEPS */}
+      <section className="how-bg" id="how">
         <div className="section-inner">
-          <p className="section-label">Our work</p>
-          <h2 className="section-heading">Real problems. Custom solutions.</h2>
+          <p className="section-label">The approach</p>
+          <h2 className="section-heading">From diagnosis to delivery</h2>
           <p className="section-sub">
-            Every engagement starts with a specific operational problem. Here are a few recent examples.
+            Whether the goal is identifying operational inefficiencies, integrating AI tools, or both,
+            we follow the same process: understand how your organization works, identify the
+            highest-impact opportunities, and build solutions that fit.
           </p>
-          <div className="cases-grid cases-grid--three">
-            <CaseCard c={cases.outdoorDtc} maxResults={2} compact />
-            <CaseCard c={cases.orderAudit} maxResults={2} compact />
-            <CaseCard c={cases.academy} compact />
+          <div className="how-grid">
+            {[
+              { n: '01', title: 'Workflow mapping', body: 'We talk to your team and map your processes to understand how work actually gets done and where inefficiency or quality gaps exist.' },
+              { n: '02', title: 'Define the opportunity', body: 'We identify where the biggest gains are and what type of solution makes the most sense, whether that\'s an AI tool, a custom-built app, a workflow automation, or some combination.' },
+              { n: '03', title: 'Tailored solution design', body: 'We design a tech-based solution that fits seamlessly with how you operate. This could be either AI-based or a tool that requires no AI at all.' },
+              { n: '04', title: 'Deployment & growth', body: 'We roll out your solution and train your team to use it. We stay engaged after launch to refine and improve based on real-world use, and to identify the next opportunity as your business evolves.' },
+            ].map((step) => (
+              <div className="how-step" key={step.n}>
+                <div className="how-step-num">{step.n}</div>
+                <h3>{step.title}</h3>
+                <p>{step.body}</p>
+              </div>
+            ))}
           </div>
         </div>
       </section>
@@ -129,8 +129,8 @@ export default function Home() {
             <div className="about-text">
               <p className="section-label">About</p>
               <h2 className="section-heading">Practical solutions, not just advice</h2>
-              <p>Most small businesses and nonprofits don&apos;t need expensive enterprise AI systems. The biggest gains usually come from redesigning a few core workflows using existing AI tools, or building something custom that fits exactly how your team works. Wind River Advisory bridges that gap, acting as a translator between what AI can actually do and how your organization operates.</p>
-              <p>We work hands-on with clients to map their workflows, identify the highest-impact opportunities, and build solutions that fit. We also help cut through the noise of AI hype. If you have questions about cost, data privacy, security, or vendor lock-in, those are exactly the right questions to ask, and we&apos;ll give you straight answers.</p>
+              <p>Most organizations don&apos;t need expensive enterprise AI systems. The biggest gains usually come from redesigning a few core workflows using existing AI tools, or building something custom that fits exactly how your team works. Wind River Advisory bridges that gap, acting as a translator between what AI can actually do and how your organization operates.</p>
+              <p>We work hands-on with clients to map their workflows, identify the highest-impact opportunities, and build solutions that fit. If you have questions about cost, data privacy, security, or vendor lock-in, those are exactly the right questions to ask, and we&apos;ll give you straight answers.</p>
               <p>Founder Brent Edelman has been on the inside of the AI industry since 2025, training frontier models for four of the five leading AI labs and developing a firsthand understanding of what these tools can and can&apos;t do. He also helps AI developers find out whether their tools can handle real work, pairing them with experienced practitioners who review test cases for realism and spot missing context: the details a professional would know but an AI would not. That work answers the same question every organization faces when deciding how to put AI to work: where is it ready to help, and where does it still need human judgment?</p>
               <p>Brent holds a Ph.D. in Economics and brings two decades of experience designing projects that helped small businesses and institutions thrive across Asia, Africa, and the Pacific. His goal is simple: give small teams access to tools that were previously out of reach, and give them time back to focus on what they do best.</p>
               <div className="about-table">

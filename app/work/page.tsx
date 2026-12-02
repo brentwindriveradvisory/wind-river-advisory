@@ -1,23 +1,18 @@
 import type { Metadata } from 'next'
 import Nav from '@/components/Nav'
 import Footer from '@/components/Footer'
-import { cases, CaseCard, type CaseStudy } from '@/components/cases'
+import { cases, CaseCard, ClientStoryHeader, outdoorStoryCases, type CaseStudy } from '@/components/cases'
 
 export const metadata: Metadata = {
   title: 'Our Work | Wind River Advisory',
   description:
-    'Case studies from Wind River Advisory: workflow and reporting automation, custom operations apps, and practical AI workshops for small businesses and nonprofits.',
+    'Case studies from Wind River Advisory: workflow and reporting automation, custom operations apps, and practical AI workshops for businesses and nonprofits.',
   alternates: {
     canonical: 'https://windriveradvisory.com/work',
   },
 }
 
 const groups: { label: string; heading: string; items: CaseStudy[] }[] = [
-  {
-    label: 'Workflow and reporting automation',
-    heading: 'Reports that build themselves',
-    items: [cases.outdoorDtc, cases.orderAudit],
-  },
   {
     label: 'Custom operations apps',
     heading: 'Apps built around how the team works',
@@ -46,8 +41,20 @@ export default function WorkPage() {
         </div>
       </div>
 
+      <section className="cases-bg" id="outdoor-dtc">
+        <div className="section-inner">
+          <p className="section-label">Client story · Workflow and reporting automation</p>
+          <ClientStoryHeader />
+          <div className="cases-grid">
+            {outdoorStoryCases.map((key) => (
+              <CaseCard c={cases[key]} key={key} />
+            ))}
+          </div>
+        </div>
+      </section>
+
       {groups.map((g, i) => (
-        <section className={`cases-bg${i % 2 === 1 ? ' cases-bg--light' : ''}`} key={g.label}>
+        <section className={`cases-bg${i % 2 === 0 ? ' cases-bg--light' : ''}`} key={g.label}>
           <div className="section-inner">
             <p className="section-label">{g.label}</p>
             <h2 className="section-heading">{g.heading}</h2>

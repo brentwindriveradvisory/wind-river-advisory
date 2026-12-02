@@ -2,16 +2,16 @@ import type { Metadata } from 'next'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'Wind River Advisory | Workflow Automation and Custom AI Tools for Small Businesses',
-  description: 'Wind River Advisory builds workflow automation, custom AI tools, and operations apps for small businesses and nonprofits, and runs practical AI workshops. Based in Lander, Wyoming, serving clients worldwide. Free 30-min discovery call.',
-  keywords: ['workflow automation', 'AI tools for small business', 'custom AI solutions', 'process automation', 'reporting automation', 'sales tax automation', 'finance automation', 'AI workshops', 'workflow improvement', 'small business consulting', 'nonprofit technology', 'Lander Wyoming'],
+  title: 'Wind River Advisory | Workflow Automation and Custom AI Tools for Businesses and Nonprofits',
+  description: 'Wind River Advisory builds workflow automation, custom AI tools, and operations apps for businesses and nonprofits, and runs practical AI workshops. Based in Lander, Wyoming, serving clients worldwide. Free 30-min discovery call.',
+  keywords: ['workflow automation', 'AI tools for business', 'AI tools for small business', 'custom AI solutions', 'process automation', 'reporting automation', 'sales tax automation', 'finance automation', 'AI workshops', 'workflow improvement', 'small business consulting', 'nonprofit technology', 'Lander Wyoming'],
   icons: {
     icon: '/mark-only-green.svg',
     apple: '/apple-touch-icon.png',
   },
   openGraph: {
-    title: 'Wind River Advisory | Workflow Automation and Custom AI Tools for Small Businesses',
-    description: 'Workflow automation, custom AI tools, and operations apps built for your operation, plus practical AI workshops. Wind River Advisory partners with small businesses and nonprofits worldwide.',
+    title: 'Wind River Advisory | Workflow Automation and Custom AI Tools for Businesses and Nonprofits',
+    description: 'Workflow automation, custom AI tools, and operations apps built for your operation, plus practical AI workshops. Wind River Advisory partners with businesses and nonprofits worldwide.',
     url: 'https://windriveradvisory.com',
     siteName: 'Wind River Advisory',
     locale: 'en_US',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary',
-    title: 'Wind River Advisory | Workflow Automation and Custom AI Tools for Small Businesses',
+    title: 'Wind River Advisory | Workflow Automation and Custom AI Tools for Businesses and Nonprofits',
     description: 'Workflow automation, custom AI tools, and operations apps built for your operation.',
   },
   alternates: {
@@ -36,7 +36,7 @@ export default function RootLayout({
     '@context': 'https://schema.org',
     '@type': 'ProfessionalService',
     name: 'Wind River Advisory',
-    description: 'Workflow automation, custom AI tools, operations apps, and AI workshops for small businesses and nonprofits.',
+    description: 'Workflow automation, custom AI tools, operations apps, and AI workshops for businesses and nonprofits.',
     url: 'https://windriveradvisory.com',
     telephone: '+13074389112',
     email: 'brent@windriveradvisory.com',

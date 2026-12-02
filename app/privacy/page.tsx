@@ -29,7 +29,7 @@ export default function PrivacyPage() {
           <div className="about-text policy-body">
             <p>
               Wind River Advisory LLC (&quot;Wind River Advisory,&quot; &quot;we,&quot; &quot;us&quot;) builds
-              workflow and reporting automations for small businesses. This policy explains what information we
+              workflow and reporting automations for businesses. This policy explains what information we
               collect, how we use it, where it is stored, how it is protected, who it is shared with, and how it is
               deleted. It covers this website and the services we provide to clients, including Wind River Reporting
               for Amazon Sellers.
