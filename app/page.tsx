@@ -40,7 +40,7 @@ export default function Home() {
           <ClientStoryHeader showIntro={false} />
           <div className="cases-grid">
             <CaseCard c={cases.marginReport} compact />
-            <CaseCard c={cases.academy} compact />
+            <CaseCard c={cases.orderAudit} compact />
           </div>
         </div>
       </section>

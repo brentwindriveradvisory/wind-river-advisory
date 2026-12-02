@@ -42,8 +42,8 @@ export const cases: Record<string, CaseStudy> = {
       'Every weekday at 6 a.m., an automation checks new orders and every open order across Shopify and ShippingEasy against 16 rules, and emails a short list of orders that need attention. Staff adjust thresholds and exceptions in a simple sheet, and a monthly summary tracks flag types, on-time shipping rates and median days to ship.',
     results: [
       'Saves about 164 hours of staff time a year, roughly $13,940',
-      'In its first full month, it caught 68 real issues across 1,289 orders, including fraud-risk orders, accessory mismatches, orders missing from the shipping system, and shipped orders with no tracking',
-      'New shipping analytics: 99.2% of orders shipped on time in November, with a median of 0.6 days to ship',
+      'Flags fraud-risk orders, accessory mismatches, orders missing from the shipping system, and shipped orders with no tracking before they become customer problems',
+      'New monthly analytics on flag types, on-time shipping rates and days to ship',
     ],
   },
   amazonSku: {
@@ -186,7 +186,7 @@ export function ClientStoryHeader({ showIntro = true }: { showIntro?: boolean })
     <div className="story-header">
       <h2 className="section-heading">Outdoor DTC brand: from manual reports to automated operations</h2>
       <p className="story-client">
-        About 20 employees · about $10M revenue · sells online, on Amazon in the US and Canada,
+        About 20 employees · sells online, on Amazon in the US and Canada,
         through dealers and at more than 30 trade shows a year
       </p>
       {showIntro && (
