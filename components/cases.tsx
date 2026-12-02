@@ -193,8 +193,7 @@ export function ClientStoryHeader({ showIntro = true }: { showIntro?: boolean })
         <p className="story-intro">
           The brand&apos;s small team was spending hours every week pulling exports from Shopify, Fishbowl, Amazon and
           ShippingEasy. They matched orders by hand and rebuilt the same spreadsheets month after month. Over four
-          months, we built seven automations that connect those systems and deliver finished reports and alerts, so the team spends its time acting on the numbers
-          instead of assembling them.
+          months, we built seven automations that connect those systems and deliver finished reports and alerts, so the team has more time to act on the numbers.
         </p>
       )}
       <div className="impact-grid">
