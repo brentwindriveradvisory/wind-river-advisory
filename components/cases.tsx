@@ -56,7 +56,7 @@ export const cases: Record<string, CaseStudy> = {
     solution:
       'Staff email three files: the Amazon US and Canada sales exports and a product cost export from Fishbowl. Within minutes they get back a finished Google Sheet. It converts Canadian sales at the Bank of Canada rate, matches every Amazon SKU to its cost in Fishbowl, and shows sales and margin by SKU for each marketplace and combined.',
     results: [
-      'Saves about 25.5 hours of staff time a year, roughly $2,168',
+      'Saves about 26 hours of staff time a year, roughly $2,168',
       'For the first time, the team can see margin by SKU on Amazon, not just sales',
       'Weekly, mid-month and month-end reports arrive in the same format every time',
     ],
