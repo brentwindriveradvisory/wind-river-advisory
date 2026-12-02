@@ -21,7 +21,7 @@ export const cases: Record<string, CaseStudy> = {
     tag: 'Margin Reporting',
     title: 'Automated margin reporting by customer segment, product line and product category',
     problem:
-      "The brand sells through its website, dealers, Amazon and more than 30 trade shows a year, but had no clear way to compare profitability across products, channels or customer segments. Answering that meant exporting data from Fishbowl and Shopify, matching thousands of order lines by hand, and rebuilding pivot tables. Each report took a full day of senior staff time, and the team needed one about 20 times a year, counting month-end and ad hoc requests.",
+      "The brand sells through its website, international dealers, Amazon and more than 30 trade shows a year, but had no clear way to compare profitability across products, channels or customer segments. Answering that meant exporting data from Fishbowl and Shopify, matching thousands of order lines by hand, and rebuilding pivot tables. Each report took a full day of senior staff time, and the team needed one about 20 times a year, counting month-end and ad hoc requests.",
     solutionName: 'Automated margin report',
     solution:
       'An automation that pulls sales and cost data from Fishbowl, matches every order to its sales channel and customer segment using Shopify data, and delivers a finished report on the 1st of each month or whenever the team needs one. It shows previous-month and year-to-date margins by product, series, category and customer segment, with no manual work. A weekly check flags any newly sold products that haven\'t been categorized yet, with a suggested product line and category based on similar items, so every sale is categorized correctly before the monthly report runs.',
