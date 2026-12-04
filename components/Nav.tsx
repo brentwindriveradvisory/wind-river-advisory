@@ -33,9 +33,9 @@ export default function Nav() {
         </a>
 
         <ul className="nav-links">
-          <li><a href="/#how">How it works</a></li>
-          <li><a href="/work">Work</a></li>
-          <li><a href="/amazon-reporting">Amazon reporting</a></li>
+          <li><a href="/#how">Our approach</a></li>
+          <li><a href="/work">Client stories</a></li>
+          <li><a href="/amazon-reporting">For Amazon sellers</a></li>
           <li><a href="/#about">About</a></li>
         </ul>
 
@@ -55,9 +55,9 @@ export default function Nav() {
       {/* Mobile menu */}
       {open && (
         <div className="mobile-menu">
-          <a href="/#how" onClick={() => setOpen(false)}>How it works</a>
-          <a href="/work" onClick={() => setOpen(false)}>Work</a>
-          <a href="/amazon-reporting" onClick={() => setOpen(false)}>Amazon reporting</a>
+          <a href="/#how" onClick={() => setOpen(false)}>Our approach</a>
+          <a href="/work" onClick={() => setOpen(false)}>Client stories</a>
+          <a href="/amazon-reporting" onClick={() => setOpen(false)}>For Amazon sellers</a>
           <a href="/#about" onClick={() => setOpen(false)}>About</a>
           <a href="/#contact" className="mobile-menu-cta" onClick={() => setOpen(false)}>Book a discovery call</a>
         </div>

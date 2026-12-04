@@ -32,7 +32,7 @@ export default function WorkPage() {
 
       <div className="page-intro">
         <div className="section-inner">
-          <p className="section-label">Our work</p>
+          <p className="section-label">Client stories</p>
           <h1 className="page-heading">Real problems. Custom solutions.</h1>
           <p className="section-sub">
             Every engagement starts with a specific operational problem. Here is a closer look at what we&apos;ve

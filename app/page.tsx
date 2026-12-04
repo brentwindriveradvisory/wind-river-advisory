@@ -32,7 +32,7 @@ export default function Home() {
       {/* CASE STUDIES (featured) */}
       <section className="cases-bg cases-bg--light" id="work">
         <div className="section-inner">
-          <p className="section-label">Our work</p>
+          <p className="section-label">Client stories</p>
           <h2 className="section-heading">Real problems. Custom solutions.</h2>
           <p className="section-sub">
             Every engagement starts with a specific operational problem. Here are a few recent examples.
@@ -48,7 +48,7 @@ export default function Home() {
       {/* WHAT WE BUILD */}
       <section className="build-bg" id="build">
         <div className="section-inner">
-          <p className="section-label">What we build</p>
+          <p className="section-label">How we help</p>
           <h2 className="section-heading">Practical tools for real operations</h2>
           <p className="section-sub">
             Most of our work falls into four areas. Many engagements combine more than one.
@@ -75,7 +75,7 @@ export default function Home() {
       {/* PROCESS STEPS */}
       <section className="how-bg" id="how">
         <div className="section-inner">
-          <p className="section-label">The approach</p>
+          <p className="section-label">Our approach</p>
           <h2 className="section-heading">From diagnosis to delivery</h2>
           <p className="section-sub">
             Whether the goal is identifying operational inefficiencies, integrating AI tools, or both,
@@ -131,7 +131,7 @@ export default function Home() {
               <h2 className="section-heading">Practical solutions, not just advice</h2>
               <p>Most organizations don&apos;t need expensive enterprise AI systems. The biggest gains usually come from redesigning a few core workflows using existing AI tools, or building something custom that fits exactly how your team works. Wind River Advisory bridges that gap, acting as a translator between what AI can actually do and how your organization operates.</p>
               <p>We work hands-on with clients to map their workflows, identify the highest-impact opportunities, and build solutions that fit. If you have questions about cost, data privacy, security, or vendor lock-in, those are exactly the right questions to ask, and we&apos;ll give you straight answers.</p>
-              <p>Founder Brent Edelman has been on the inside of the AI industry since 2025, training frontier models for four of the five leading AI labs and developing a firsthand understanding of what these tools can and can&apos;t do. He also helps AI developers find out whether their tools can handle real work, pairing them with experienced practitioners who review test cases for realism and spot missing context: the details a professional would know but an AI would not. That work answers the same question every organization faces when deciding how to put AI to work: where is it ready to help, and where does it still need human judgment?</p>
+              <p>Founder Brent Edelman has been on the inside of the AI industry, training frontier models for four of the five leading AI labs and developing a firsthand understanding of what these tools can and can&apos;t do. He also helps AI developers find out whether their tools can handle real work, pairing them with experienced practitioners who review test cases for realism and spot missing context: the details a professional would know but an AI would not. That work answers the same question every organization faces when deciding how to put AI to work: where is it ready to help, and where does it still need human judgment?</p>
               <p>Brent holds a Ph.D. in Economics and brings two decades of experience designing projects that helped small businesses and institutions thrive across Asia, Africa, and the Pacific. His goal is simple: give small teams access to tools that were previously out of reach, and give them time back to focus on what they do best.</p>
               <div className="about-table">
                 <p className="about-table-heading">How we work</p>

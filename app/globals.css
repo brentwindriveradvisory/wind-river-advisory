@@ -1160,3 +1160,21 @@ footer {
 .case-card-link:hover {
   color: var(--teal-dark);
 }
+
+/* ── NAV: keep labels on one line; switch to the menu button on narrower screens ── */
+.nav-links a,
+.nav-cta,
+.nav-logo-name {
+  white-space: nowrap;
+}
+
+@media (max-width: 1150px) {
+  .nav-links,
+  .nav-cta-desktop {
+    display: none;
+  }
+
+  .nav-hamburger {
+    display: flex;
+  }
+}
