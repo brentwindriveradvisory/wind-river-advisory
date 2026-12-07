@@ -1178,3 +1178,28 @@ footer {
     display: flex;
   }
 }
+
+/* ── CASE QUOTE ── */
+.case-quote {
+  margin-top: 1.5rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--teal);
+}
+
+.case-quote p {
+  font-size: 15px;
+  font-style: italic;
+  font-weight: 300;
+  color: var(--ink);
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+.case-quote cite {
+  display: block;
+  font-size: 12px;
+  font-style: normal;
+  font-weight: 500;
+  color: var(--ink-soft);
+  letter-spacing: 0.02em;
+}

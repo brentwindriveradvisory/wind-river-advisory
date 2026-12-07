@@ -13,6 +13,7 @@ export type CaseStudy = {
   solution: string
   solutionItems?: { label: string; text: string }[]
   results?: string[]
+  quote?: { text: string; attribution: string }
 }
 
 export const cases: Record<string, CaseStudy> = {
@@ -45,6 +46,10 @@ export const cases: Record<string, CaseStudy> = {
       'In its first full month, it caught 68 real issues across 1,289 orders, including fraud-risk orders, accessory mismatches, orders missing from the shipping system, and shipped orders with no tracking',
       'New shipping analytics: 99.2% of orders shipped on time in November, with a median of 0.6 days to ship',
     ],
+    quote: {
+      text: 'The audit went so much faster today with that summary email. I think that is going to end up being a project that has a lasting effect.',
+      attribution: 'Director of Systems and Admin, outdoor DTC brand',
+    },
   },
   amazonSku: {
     id: 'amazon-sku',
@@ -163,6 +168,12 @@ export function CaseCard({ c, maxResults, compact }: { c: CaseStudy; maxResults?
             ))}
           </ul>
         </div>
+      )}
+      {c.quote && (
+        <blockquote className="case-quote">
+          <p>&ldquo;{c.quote.text}&rdquo;</p>
+          <cite>{c.quote.attribution}</cite>
+        </blockquote>
       )}
       {compact && (
         <a href={`/work#${c.id}`} className="case-card-link">Read the full case →</a>
