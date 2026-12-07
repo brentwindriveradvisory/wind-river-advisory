@@ -15,7 +15,7 @@ export const metadata: Metadata = {
 const groups: { label: string; heading: string; items: CaseStudy[] }[] = [
   {
     label: 'Custom operations apps',
-    heading: 'Apps built around how the team works',
+    heading: 'Apps built for how your team works',
     items: [cases.academy, cases.tennis],
   },
   {
