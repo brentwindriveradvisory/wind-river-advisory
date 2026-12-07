@@ -36,7 +36,7 @@ export default function WorkPage() {
           <h1 className="page-heading">Real problems. Custom solutions.</h1>
           <p className="section-sub">
             Every engagement starts with a specific operational problem. Here is a closer look at what we&apos;ve
-            built and delivered, grouped by the kind of work involved.
+            built and delivered.
           </p>
         </div>
       </div>
