@@ -111,7 +111,8 @@ export default function Home() {
               We recently partnered with Central Wyoming College&apos;s{' '}
               <a href="https://www.cwc.edu/bootstrap-collaborative/" target="_blank" rel="noopener noreferrer"><strong>Bootstrap Collaborative</strong></a>{' '}
               to deliver a{' '}
-              <a href="https://www.cwc.edu/event/ai-for-small-business-workshop/" target="_blank" rel="noopener noreferrer"><strong>practical AI for Small Business workshop</strong></a>. Before the session, we surveyed participants about their
+              practical{' '}
+              <a href="https://www.cwc.edu/event/ai-for-small-business-workshop/" target="_blank" rel="noopener noreferrer"><strong>AI for Small Business workshop</strong></a>. Before the session, we surveyed participants about their
               businesses, current use of AI, and biggest obstacles, then built the content around what they
               actually wanted to learn.
             </p>

@@ -11,7 +11,7 @@ export type CaseStudy = {
   problemItems?: string[]
   problemAfter?: string
   solutionLabel?: string
-  solutionName: string
+  solutionName: ReactNode
   solution: string
   solutionItems?: { label: string; text: string }[]
   results?: string[]
@@ -129,7 +129,9 @@ export const cases: Record<string, CaseStudy> = {
         wanted a practical introduction to AI for local business owners, grounded in their real day-to-day work.
       </>,
     solutionLabel: 'What we delivered',
-    solutionName: 'AI for Small Business workshop',
+    solutionName: (
+      <a href="https://www.cwc.edu/event/ai-for-small-business-workshop/" target="_blank" rel="noopener noreferrer">AI for Small Business workshop</a>
+    ),
     solution:
       'Before the session, we surveyed participants about their businesses, current use of AI, and biggest obstacles, then built the content around what they actually wanted to learn, from everyday time-saving tools to getting started on a limited budget. 25 people attended in person.',
   },
