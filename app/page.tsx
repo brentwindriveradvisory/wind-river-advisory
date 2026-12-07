@@ -42,6 +42,9 @@ export default function Home() {
             <CaseCard c={cases.marginReport} compact />
             <CaseCard c={cases.orderAudit} compact />
           </div>
+          <p className="cases-more">
+            <a href="/work" className="text-link">Read more client stories &rarr;</a>
+          </p>
         </div>
       </section>
 

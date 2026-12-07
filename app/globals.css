@@ -930,6 +930,12 @@ footer {
   color: var(--teal-dark);
 }
 
+.cases-more {
+  margin-top: 2rem;
+  text-align: center;
+  font-size: 16px;
+}
+
 .text-link {
   color: var(--teal);
   border-bottom: 1px solid var(--sage-light);
