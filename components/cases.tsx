@@ -15,7 +15,7 @@ export type CaseStudy = {
   solution: string
   solutionItems?: { label: string; text: string }[]
   results?: string[]
-  quote?: { text: string; attribution: string }
+  quote?: { text: string; attribution: ReactNode }
 }
 
 export const cases: Record<string, CaseStudy> = {
@@ -116,6 +116,15 @@ export const cases: Record<string, CaseStudy> = {
     solutionName: 'Yo! Attend, custom attendance + communications web app',
     solution:
       'A browser-based app (no download needed) that syncs confirmed bookings directly from the existing booking system, lets coaches tap to mark attendance, automates absence and reminder emails, tracks makeup sessions, and exports a full attendance backup with one click; accessible from any phone or computer, with all data saved in real time.',
+    quote: {
+      text: 'I was having trouble tracking attendance for my tennis business, and after our first consultation, Brent created a prototype app within 48 hours. He is highly attentive to your pain points and overall needs, and it was an absolute joy working with him.',
+      attribution: (
+        <>
+          Yoofi Derby, Owner,{' '}
+          <a href="https://www.yo-tennis.com/" target="_blank" rel="noopener noreferrer">Yo! Tennis</a>
+        </>
+      ),
+    },
   },
   workshop: {
     id: 'workshop',

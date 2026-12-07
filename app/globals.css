@@ -814,6 +814,16 @@ footer {
   color: var(--teal-dark);
 }
 
+.case-quote cite a {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.case-quote cite a:hover {
+  color: var(--teal-dark);
+}
+
 .case-problem p a {
   color: var(--teal);
   text-decoration: underline;
