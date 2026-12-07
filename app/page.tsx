@@ -144,7 +144,7 @@ export default function Home() {
                 {[
                   { label: 'Engagement style', value: 'Project or retainer' },
                   { label: 'Format', value: 'Remote or in-person' },
-                  { label: 'Typical engagement', value: '1–3 months' },
+                  { label: 'Typical engagement', value: '1–4 months' },
                   { label: 'First step', value: 'Free 30-min discovery call' },
                 ].map(({ label, value }) => (
                   <div className="aside-item" key={label}>
