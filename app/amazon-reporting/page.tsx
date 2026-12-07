@@ -19,8 +19,8 @@ const features = [
     body: 'Units, product sales, Amazon fees and net proceeds for every SKU, combined with your product costs to show what each item actually earns after fees.',
   },
   {
-    title: 'US and Canada in one report',
-    body: 'Sales from both marketplaces in a single report, with Canadian amounts converted to US dollars using published daily exchange rates.',
+    title: 'Multiple marketplaces in one report',
+    body: 'Sales from every Amazon marketplace you sell in, combined in a single report, with amounts in other currencies converted to your home currency using published daily exchange rates.',
   },
   {
     title: 'Payout balance reconciliation',
@@ -28,7 +28,7 @@ const features = [
   },
   {
     title: 'Delivered on your schedule',
-    body: 'Reports run automatically, weekly, mid-month or monthly, and are saved to your own Google Sheets, with a link sent by email. No downloads or copy-and-paste.',
+    body: 'Reports run automatically when you want them to run: weekly, monthly or on demand. They are saved to the spreadsheet tool your team already uses, with a link sent by email. No downloads or copy-and-paste.',
   },
 ]
 
@@ -60,8 +60,8 @@ const dataPoints = [
   { label: 'Data used', value: 'Transactions, fees, settlements, payouts' },
   { label: 'Customer personal data', value: 'Not requested or stored' },
   { label: 'Where reports live', value: 'Your own Google Workspace' },
-  { label: 'Credentials', value: 'Encrypted, never in reports or code' },
-  { label: 'Revoking access', value: 'Anytime, from Seller Central' },
+  { label: 'Credentials', value: 'Encrypted' },
+  { label: 'Revoking access', value: 'Anytime from Seller Central' },
 ]
 
 function Mark() {
@@ -102,8 +102,8 @@ export default function AmazonReportingPage() {
           </div>
           <p className="section-sub">
             Automated sales, fee, margin and payout reporting for Amazon sellers. {APP_NAME} connects to your
-            seller account with read-only access and turns your Amazon financial data into finished reports, so
-            your team stops downloading and stitching together exports by hand.
+            seller account with read-only access and turns your Amazon financial data into finished reports,
+            eliminating the need to download and combine reports by hand.
           </p>
           <a href="/#contact" className="btn-primary">Book a discovery call</a>
         </div>

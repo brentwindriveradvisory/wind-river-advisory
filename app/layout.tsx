@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: 'Wind River Advisory | Workflow Automation and Custom AI Tools for Businesses and Nonprofits',
-    description: 'Workflow automation, custom AI tools, and operations apps built for your operation, plus practical AI workshops. Wind River Advisory partners with businesses and nonprofits worldwide.',
+    description: 'Workflow automation, custom AI tools, and operations apps built for your operations, plus practical AI workshops. Wind River Advisory partners with businesses and nonprofits worldwide.',
     url: 'https://windriveradvisory.com',
     siteName: 'Wind River Advisory',
     locale: 'en_US',
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary',
     title: 'Wind River Advisory | Workflow Automation and Custom AI Tools for Businesses and Nonprofits',
-    description: 'Workflow automation, custom AI tools, and operations apps built for your operation.',
+    description: 'Workflow automation, custom AI tools, and operations apps built for your operations.',
   },
   alternates: {
     canonical: 'https://windriveradvisory.com',

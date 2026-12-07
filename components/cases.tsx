@@ -28,7 +28,7 @@ export const cases: Record<string, CaseStudy> = {
       'An automation that pulls sales and cost data from Fishbowl, matches every order to its sales channel and customer segment using Shopify data, and delivers a finished report on the 1st of each month or whenever the team needs one. It shows previous-month and year-to-date margins by product, series, category and customer segment, with no manual work. A weekly check flags any newly sold products that haven\'t been categorized yet, with a suggested product line and category based on similar items, so every sale is categorized correctly before the monthly report runs.',
     results: [
       'Saves about 160 hours of staff time a year, roughly $13,600',
-      "Runs on its own in about two minutes and ties line for line to Fishbowl's totals",
+      'Runs on its own in about two minutes',
       'For the first time, the team can see margins by customer segment, product line and product category',
     ],
   },
@@ -189,7 +189,7 @@ export const outdoorStoryCases = ['marginReport', 'orderAudit', 'amazonSku', 'mo
 const impact = [
   { value: '372 hours', label: 'of staff time saved each year' },
   { value: '$31,600', label: 'in staff time each year' },
-  { value: '7', label: 'automations now in use' },
+  { value: '8', label: 'automations now in use' },
 ]
 
 export function ClientStoryHeader({ showIntro = true }: { showIntro?: boolean }) {
@@ -204,7 +204,7 @@ export function ClientStoryHeader({ showIntro = true }: { showIntro?: boolean })
         <p className="story-intro">
           The brand&apos;s small team was spending hours every week pulling exports from Shopify, Fishbowl, Amazon and
           ShippingEasy. They matched orders by hand and rebuilt the same spreadsheets month after month. Over four
-          months, we built seven automations that connect those systems and deliver finished reports and alerts, so the team has more time to act on the numbers.
+          months, we built eight automations that connect those systems and deliver finished reports and alerts, so the team has more time to act on the numbers.
         </p>
       )}
       <div className="impact-grid">
