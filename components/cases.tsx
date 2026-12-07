@@ -1,11 +1,13 @@
 // Case study content shared by the homepage (featured) and the Work page (full set).
 
+import type { ReactNode } from 'react'
+
 export type CaseStudy = {
   id: string
   tag: string
   title: string
   problemLabel?: string
-  problem: string
+  problem: ReactNode
   problemItems?: string[]
   problemAfter?: string
   solutionLabel?: string
@@ -100,6 +102,10 @@ export const cases: Record<string, CaseStudy> = {
     solutionName: 'Rise Academy Attendance & Payments, custom operations web app',
     solution:
       "A browser-based app that manages the full operation in one place: attendance with session lock and confirm, automated WhatsApp and email notifications for absences and cancellations, monthly payment tracking with running balances, bank statement import with auto-categorized expenses, and a one-click P&L report. Enrollment stats and per-student attendance percentages update automatically. Monthly schedules self-generate based on each class's recurring pattern. Runs from any phone or computer, no download needed.",
+    quote: {
+      text: 'With over 100 students, scheduling make-up classes, keeping track of payments, calculating teacher hours and monitoring attendance all needed numerous spreadsheets and excessive human labor. Everything is now in one location thanks to this app. It was almost instantly usable by our staff, and it has reduced errors and saved us a great deal of administrative time.',
+      attribution: 'Ketevan Chogovadze, CEO, Rise Academy',
+    },
   },
   tennis: {
     id: 'tennis',
@@ -117,11 +123,15 @@ export const cases: Record<string, CaseStudy> = {
     title: 'An AI for Small Business workshop built around what owners wanted to learn',
     problemLabel: 'The brief',
     problem:
-      'A small-business support network at a community college wanted a practical introduction to AI for local business owners, grounded in their real day-to-day work.',
+      <>
+        Central Wyoming College&apos;s{' '}
+        <a href="https://www.cwc.edu/bootstrap-collaborative/" target="_blank" rel="noopener noreferrer"><strong>Bootstrap Collaborative</strong></a>{' '}
+        wanted a practical introduction to AI for local business owners, grounded in their real day-to-day work.
+      </>,
     solutionLabel: 'What we delivered',
     solutionName: 'AI for Small Business workshop',
     solution:
-      'Before the session, we surveyed participants about their businesses, current use of AI, and biggest obstacles, then built the content around what they actually wanted to learn, from everyday time-saving tools to getting started on a limited budget.',
+      'Before the session, we surveyed participants about their businesses, current use of AI, and biggest obstacles, then built the content around what they actually wanted to learn, from everyday time-saving tools to getting started on a limited budget. 25 people attended in person.',
   },
 }
 

@@ -804,6 +804,30 @@ footer {
   margin-bottom: 1rem;
 }
 
+.case-problem p a {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.case-problem p a:hover {
+  color: var(--teal-dark);
+}
+
+.workshop-body p a {
+  color: var(--teal);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.workshop-body p a:hover {
+  color: var(--teal-dark);
+}
+
+.workshop-body p strong {
+  font-weight: 600;
+}
+
 .workshop-body .btn-primary {
   display: inline-block;
   margin-top: 0.5rem;
