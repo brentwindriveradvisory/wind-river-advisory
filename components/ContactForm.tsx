@@ -45,7 +45,7 @@ export default function ContactForm() {
   }
 
   return (
-    <form className="contact-form" onSubmit={handleSubmit}>
+    <form id="contact-form" className="contact-form" onSubmit={handleSubmit}>
       <div className="form-row">
         <div className="form-group">
           <label htmlFor="firstName">First name</label>

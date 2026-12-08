@@ -25,6 +25,11 @@ html {
   scroll-behavior: smooth;
 }
 
+#contact,
+#contact-form {
+  scroll-margin-top: 88px;
+}
+
 body {
   font-family: var(--sans);
   background: var(--white);

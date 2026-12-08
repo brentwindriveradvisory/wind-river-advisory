@@ -74,7 +74,7 @@ export default function WorkPage() {
           <p className="work-cta-text">
             Book a free 30-minute call to talk through what you&apos;re working on.
           </p>
-          <a href="/#contact" className="btn-primary">Book a discovery call</a>
+          <a href="/#contact-form" className="btn-primary">Book a discovery call</a>
         </div>
       </section>
 

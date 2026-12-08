@@ -23,7 +23,7 @@ export default function Home() {
             tasks, and reduce administrative burden, using practical, custom-built tools and AI designed for how you work.
           </p>
           <div className="hero-actions">
-            <a href="#contact" className="btn-primary">Book a discovery call</a>
+            <a href="#contact-form" className="btn-primary">Book a discovery call</a>
             <a href="#work" className="btn-secondary">See client results</a>
           </div>
         </div>
@@ -123,7 +123,7 @@ export default function Home() {
               If you lead a chamber of commerce, business association, or nonprofit network, we can build a
               session around your members.
             </p>
-            <a href="#contact" className="btn-primary">Ask about a workshop</a>
+            <a href="#contact-form" className="btn-primary">Ask about a workshop</a>
           </div>
         </div>
       </section>

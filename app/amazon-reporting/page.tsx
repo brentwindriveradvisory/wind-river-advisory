@@ -105,7 +105,7 @@ export default function AmazonReportingPage() {
             seller account with read-only access and turns your Amazon financial data into finished reports,
             eliminating the need to download and combine reports by hand.
           </p>
-          <a href="/#contact" className="btn-primary">Book a discovery call</a>
+          <a href="/#contact-form" className="btn-primary">Book a discovery call</a>
         </div>
       </div>
 
@@ -180,7 +180,7 @@ export default function AmazonReportingPage() {
               costs live. After a free 30-minute discovery call, we send a written quote covering the setup and any
               ongoing support, so you know the full cost before any work begins.
             </p>
-            <a href="/#contact" className="btn-primary">Book a discovery call</a>
+            <a href="/#contact-form" className="btn-primary">Book a discovery call</a>
           </div>
         </div>
       </section>
@@ -193,7 +193,7 @@ export default function AmazonReportingPage() {
           <p className="work-cta-text">
             Email brent@windriveradvisory.com or call +1 (307) 438-9112.
           </p>
-          <a href="/#contact" className="btn-primary">Book a discovery call</a>
+          <a href="/#contact-form" className="btn-primary">Book a discovery call</a>
           <p className="trademark-note">
             Amazon is a trademark of Amazon.com, Inc. or its affiliates. Wind River Advisory is an independent
             company and is not affiliated with or endorsed by Amazon.

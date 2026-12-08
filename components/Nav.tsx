@@ -39,7 +39,7 @@ export default function Nav() {
           <li><a href="/#about">About</a></li>
         </ul>
 
-        <a href="/#contact" className="nav-cta nav-cta-desktop">Book a discovery call</a>
+        <a href="/#contact-form" className="nav-cta nav-cta-desktop">Book a discovery call</a>
 
         <button
           className={`nav-hamburger${open ? ' nav-hamburger--open' : ''}`}
@@ -59,7 +59,7 @@ export default function Nav() {
           <a href="/work" onClick={() => setOpen(false)}>Client stories</a>
           <a href="/amazon-reporting" onClick={() => setOpen(false)}>For Amazon sellers</a>
           <a href="/#about" onClick={() => setOpen(false)}>About</a>
-          <a href="/#contact" className="mobile-menu-cta" onClick={() => setOpen(false)}>Book a discovery call</a>
+          <a href="/#contact-form" className="mobile-menu-cta" onClick={() => setOpen(false)}>Book a discovery call</a>
         </div>
       )}
     </>
