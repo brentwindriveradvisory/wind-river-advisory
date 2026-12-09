@@ -100,6 +100,10 @@ export const cases: Record<string, CaseStudy> = {
       'Sales tax by state and by county is ready to file each month',
       'The month-end payout balance is exact every time, with no payouts to back out',
     ],
+    quote: {
+      text: "Month-end is a lot easier now. Our Shopify orders, payouts and sales tax reports show up on their own, the sales tax is broken out and ready to file, and the payout balance is right every time. It's one less thing I have to chase down each month.",
+      attribution: 'Co-owner and CFO, outdoor DTC brand',
+    },
   },
   academy: {
     id: 'academy',
