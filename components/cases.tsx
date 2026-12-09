@@ -33,6 +33,10 @@ export const cases: Record<string, CaseStudy> = {
       'Runs on its own in about two minutes',
       'For the first time, the team can see margins by customer segment, product line and product category',
     ],
+    quote: {
+      text: 'Working with Brent has been fantastic. He grasped our business and our needs very quickly, pulled information from our various platforms and turned it into a very usable margin report. We now have our margins by product line, category and customer segment in a well-built automated report just when we need it. We now use it for monthly reviews of our pricing and discount strategy as well as quarterly reviews of customer and product pricing.',
+      attribution: 'Co-owner and CFO, outdoor DTC brand',
+    },
   },
   orderAudit: {
     id: 'order-audit',
@@ -96,10 +100,6 @@ export const cases: Record<string, CaseStudy> = {
       'Sales tax by state and by county is ready to file each month',
       'The month-end payout balance is exact every time, with no payouts to back out',
     ],
-    quote: {
-      text: 'Working with Brent has been fantastic. He grasped our business and our needs very quickly, pulled information from our various platforms and turned it into very usable reports. We now have this information in well-built automated reports just when we need it.',
-      attribution: 'Co-owner and CFO, outdoor DTC brand',
-    },
   },
   academy: {
     id: 'academy',
