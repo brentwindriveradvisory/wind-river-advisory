@@ -39,17 +39,17 @@ export const cases: Record<string, CaseStudy> = {
     tag: 'Order Operations',
     title: 'A daily order audit that catches problems before customers do',
     problem:
-      'Every morning, staff spent 30 minutes reviewing new Shopify orders for fraud risk, missing addresses and special instructions. Each week, they spent another 45 minutes checking open orders against ShippingEasy to find shipments running late. It was slow, easy to miss things in, and gave no view of patterns over time.',
+      'Every morning, staff spent 30 minutes reviewing new Shopify orders for fraud risk, missing addresses and special instructions. Each week, they spent another 45 minutes checking open orders against ShippingEasy to find shipments running late. It was slow, it was easy to miss things, and it gave no view of patterns over time.',
     solutionName: 'Automated daily order audit',
     solution:
       'Every weekday at 6 a.m., an automation checks new orders and every open order across Shopify and ShippingEasy against 16 rules, and emails a short list of orders that need attention. Staff adjust thresholds and exceptions in a simple sheet, and a monthly summary tracks flag types, on-time shipping rates and median days to ship.',
     results: [
       'Saves about 164 hours of staff time a year, roughly $13,940',
-      'In its first full month, it caught 68 real issues across 1,289 orders, including fraud-risk orders, accessory mismatches, orders missing from the shipping system, and shipped orders with no tracking',
+      'In its first full month, it caught 68 issues that needed action across 1,289 orders, including fraud-risk orders, accessory mismatches, orders missing from the shipping system, and shipped orders with no tracking',
       'New shipping analytics: 99.2% of orders shipped on time in November, with a median of 0.6 days to ship',
     ],
     quote: {
-      text: 'The audit went so much faster today with that summary email. I think that is going to end up being a project that has a lasting effect.',
+      text: 'The audit goes so much faster with that summary email, and it catches things we used to miss. It has turned out to be a project with a lasting effect.',
       attribution: 'Director of Systems and Admin, outdoor DTC brand',
     },
   },
@@ -61,12 +61,16 @@ export const cases: Record<string, CaseStudy> = {
       'The brand sells on Amazon in both the US and Canada and tracked sales by product throughout the month. Each report meant downloading exports from both marketplaces, converting Canadian dollars, and combining everything in a spreadsheet. That took 45 minutes for the mid-month and month-end reports and 10 minutes for each weekly check. Even then, the reports showed sales only, not what each product actually earned.',
     solutionName: 'Automated Amazon sales and margin report',
     solution:
-      'Staff email three files: the Amazon US and Canada sales exports and a product cost export from Fishbowl. Within minutes they get back a finished Google Sheet. It converts Canadian sales at the Bank of Canada rate, matches every Amazon SKU to its cost in Fishbowl, and shows sales and margin by SKU for each marketplace and combined.',
+      'Staff email three files: the Amazon US and Canada sales exports and a product cost export from Fishbowl. Within minutes they get back a finished Google Sheet. It converts Canadian sales at the Bank of Canada rate, matches every Amazon SKU to its cost in Fishbowl, and shows sales and margin by SKU for each marketplace and combined. Because it can run any week, the team can watch sales and margin during busy periods and decide where advertising spend is paying off.',
     results: [
       'Saves about 26 hours of staff time a year, roughly $2,168',
       'For the first time, the team can see margin by SKU on Amazon, not just sales',
       'Weekly, mid-month and month-end reports arrive in the same format every time',
     ],
+    quote: {
+      text: "I used to download the US and Canada exports, convert the Canadian sales and piece it all together in a spreadsheet every time. Now the report just shows up, in the same format every time, whether it's the weekly check or month-end. We've already used it to track advertising spending over a large holiday selling weekend.",
+      attribution: 'Director of Systems and Admin, outdoor DTC brand',
+    },
   },
   monthEnd: {
     id: 'month-end',
@@ -92,6 +96,10 @@ export const cases: Record<string, CaseStudy> = {
       'Sales tax by state and by county is ready to file each month',
       'The month-end payout balance is exact every time, with no payouts to back out',
     ],
+    quote: {
+      text: 'Working with Brent has been fantastic. He grasped our business and our needs very quickly, pulled information from our various platforms and turned it into very usable reports. We now have this information in well-built automated reports just when we need it.',
+      attribution: 'Co-owner and CFO, outdoor DTC brand',
+    },
   },
   academy: {
     id: 'academy',
@@ -103,7 +111,7 @@ export const cases: Record<string, CaseStudy> = {
     solution:
       "A browser-based app that manages the full operation in one place: attendance with session lock and confirm, automated WhatsApp and email notifications for absences and cancellations, monthly payment tracking with running balances, bank statement import with auto-categorized expenses, and a one-click P&L report. Enrollment stats and per-student attendance percentages update automatically. Monthly schedules self-generate based on each class's recurring pattern. Runs from any phone or computer, no download needed.",
     quote: {
-      text: 'With over 100 students, scheduling make-up classes, keeping track of payments, calculating teacher hours and monitoring attendance all needed numerous spreadsheets and excessive human labor. Everything is now in one location thanks to this app. It was almost instantly usable by our staff, and it has reduced errors and saved us a great deal of administrative time.',
+      text: "With more than 100 students, we used to juggle several spreadsheets to schedule make-up classes, track payments, calculate teacher hours and monitor attendance. Now it's all in one place. Brent took the time to understand how we actually work before building anything, and our staff were using the app almost immediately. It has cut our errors and saved us many hours of administrative time.",
       attribution: 'Ketevan Chogovadze, CEO, Rise Academy',
     },
   },
