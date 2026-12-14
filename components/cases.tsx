@@ -27,9 +27,9 @@ export const cases: Record<string, CaseStudy> = {
       "The brand sells through its website, international dealers, Amazon and more than 30 trade shows a year, but had no clear way to compare profitability across products, channels or customer segments. Answering that meant exporting data from Fishbowl and Shopify, matching thousands of order lines by hand, and rebuilding pivot tables. Each report took a full day of senior staff time, and the team needed one about 20 times a year, counting month-end and ad hoc requests.",
     solutionName: 'Automated margin report',
     solution:
-      'An automation that pulls sales and cost data from Fishbowl, matches every order to its sales channel and customer segment using Shopify data, and delivers a finished report on the 1st of each month or whenever the team needs one. It shows previous-month and year-to-date margins by product, series, category and customer segment, with no manual work. A weekly check flags any newly sold products that haven\'t been categorized yet, with a suggested product line and category based on similar items, so every sale is categorized correctly before the monthly report runs.',
+      'An automation that pulls sales and cost data from Fishbowl, matches every order to its sales channel and customer segment using Shopify data, brings in Amazon sales and fees so Amazon margins sit alongside every other channel, and delivers a finished report on the 1st of each month or whenever the team needs one. It shows previous-month and year-to-date margins by product, series, category and customer segment, with no manual work. A weekly check flags any newly sold products that haven\'t been categorized yet, with a suggested product line and category based on similar items, so every sale is categorized correctly before the monthly report runs.',
     results: [
-      'Saves about 160 hours of staff time a year, roughly $13,600',
+      'Saves about 186 hours of staff time a year, roughly $15,810',
       'Runs on its own in about two minutes',
       'For the first time, the team can see margins by customer segment, product line and product category',
     ],
@@ -67,7 +67,7 @@ export const cases: Record<string, CaseStudy> = {
     solution:
       'Staff email three files: the Amazon US and Canada sales exports and a product cost export from Fishbowl. Within minutes they get back a finished Google Sheet. It converts Canadian sales at the Bank of Canada rate, matches every Amazon SKU to its cost in Fishbowl, and shows sales and margin by SKU for each marketplace and combined. Because it can run any week, the team can watch sales and margin during busy periods and decide where advertising spend is paying off.',
     results: [
-      'Saves about 26 hours of staff time a year, roughly $2,168',
+      'Saves about 32 hours of staff time a year, roughly $2,720',
       'For the first time, the team can see margin by SKU on Amazon, not just sales',
       'Weekly, mid-month and month-end reports arrive in the same format every time',
     ],
@@ -83,7 +83,7 @@ export const cases: Record<string, CaseStudy> = {
     problem: 'Every month, staff built three reports by hand from Shopify:',
     problemItems: [
       'An orders report with a tab for every trade show and sales channel (60 minutes)',
-      'A payouts report used to file sales tax (30 minutes)',
+      'A payouts report covering Shopify and Amazon, used to file sales tax (50 minutes)',
       "A check of the payout balance for the CFO's month-end reconciliation (20 minutes)",
     ],
     problemAfter:
@@ -92,11 +92,11 @@ export const cases: Record<string, CaseStudy> = {
     solution: 'Three automations now run on their own each month:',
     solutionItems: [
       { label: 'Orders report', text: 'sorts every order to the right trade show or sales channel, using rules staff edit in a shared sheet, and adds cash totals per show.' },
-      { label: 'Payouts report', text: 'breaks out sales tax by state, and by county for their home state, ready for filing.' },
+      { label: 'Payouts report', text: 'combines Shopify and Amazon payouts and breaks out sales tax by state, and by county for their home state, ready for filing.' },
       { label: 'Payout balance', text: 'captured at 12:01 a.m. on the 1st, so the CFO gets the exact month-end figure.' },
     ],
     results: [
-      'Saves about 22 hours of staff time a year, roughly $1,870',
+      'Saves about 26 hours of staff time a year, roughly $2,210',
       'Sales tax by state and by county is ready to file each month',
       'The month-end payout balance is exact every time, with no payouts to back out',
     ],
@@ -220,8 +220,8 @@ export function CaseCard({ c, maxResults, compact }: { c: CaseStudy; maxResults?
 export const outdoorStoryCases = ['marginReport', 'orderAudit', 'amazonSku', 'monthEnd']
 
 const impact = [
-  { value: '372 hours', label: 'of staff time saved each year' },
-  { value: '$31,600', label: 'in staff time each year' },
+  { value: '407 hours', label: 'of staff time saved each year' },
+  { value: '$34,600', label: 'in staff time each year' },
   { value: '8', label: 'automations now in use' },
 ]
 
@@ -237,7 +237,7 @@ export function ClientStoryHeader({ showIntro = true }: { showIntro?: boolean })
         <p className="story-intro">
           The brand&apos;s small team was spending hours every week pulling exports from Shopify, Fishbowl, Amazon and
           ShippingEasy. They matched orders by hand and rebuilt the same spreadsheets month after month. Over four
-          months, we built eight automations that connect those systems and deliver finished reports and alerts, so the team has more time to act on the numbers.
+          months, we built eight automations that connect those systems and deliver finished reports and alerts, so the team has more time to act on the numbers. Since the work began, the brand has also added a new position to its team.
         </p>
       )}
       <div className="impact-grid">
