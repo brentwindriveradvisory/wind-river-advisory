@@ -222,7 +222,7 @@ export const outdoorStoryCases = ['marginReport', 'orderAudit', 'amazonSku', 'mo
 const impact = [
   { value: '407 hours', label: 'of staff time saved each year' },
   { value: '$34,600', label: 'in staff time each year' },
-  { value: '8', label: 'automations now in use' },
+  { value: '10', label: 'integrated automations now in use' },
 ]
 
 export function ClientStoryHeader({ showIntro = true }: { showIntro?: boolean }) {
@@ -237,7 +237,7 @@ export function ClientStoryHeader({ showIntro = true }: { showIntro?: boolean })
         <p className="story-intro">
           The brand&apos;s small team was spending hours every week pulling exports from Shopify, Fishbowl, Amazon and
           ShippingEasy. They matched orders by hand and rebuilt the same spreadsheets month after month. Over four
-          months, we built eight automations that connect those systems and deliver finished reports and alerts, so the team has more time to act on the numbers. Since the work began, the brand has also added a new position to its team.
+          months, we built ten integrated automations that connect those systems and deliver finished reports and alerts, so the team has more time to act on the numbers. Since the work began, the brand has also added a new position to its team.
         </p>
       )}
       <div className="impact-grid">
